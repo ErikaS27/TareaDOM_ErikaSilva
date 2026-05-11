@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sitio DOM - Silva</title>
+
+    <style>
+
+        body{
+            text-align: center;
+            font-family: Arial;
+            margin-top: 50px;
+            background-color: white;
+        }
+
+        h1{
+            color: darkblue;
+        }
+
+        button{
+            padding: 10px;
+            margin: 5px;
+            border: none;
+            background-color: darkblue;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background-color: blue;
+        }
+
+        img{
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body id="fondo">
+
+    <h1 id="titulo">
+        Mi Sitio Web con DOM
+    </h1>
+
+    <p id="mensaje">
+        Bienvenido a mi actividad de JavaScript.
+    </p>
+
+    <img
+        id="imagen"
+        src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"
+        width="150"
+    >
+
+    <br><br>
+
+    <button onclick="cambiarTexto()">
+        Cambiar Texto
+    </button>
+
+    <button onclick="cambiarColor()">
+        Cambiar Fondo
+    </button>
+
+    <button onclick="mostrarFecha()">
+        Mostrar Fecha
+    </button>
+
+    <button onclick="ocultarImagen()">
+        Ocultar Imagen
+    </button>
+
+    <script src="scripts/functions.js"></script>
+
+</body>
+
+</html>
